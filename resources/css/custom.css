@@ -1,0 +1,60 @@
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.badge-status {
+    font-size: 0.85rem;
+    padding: 0.5rem 1rem;
+}
+
+.booking-timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.booking-timeline::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #007bff;
+}
+
+.stat-card {
+    border-left: 4px solid;
+}
+
+.stat-card.primary {
+    border-color: #007bff;
+}
+
+.stat-card.success {
+    border-color: #28a745;
+}
+
+.stat-card.warning {
+    border-color: #ffc107;
+}
+
+.stat-card.danger {
+    border-color: #dc3545;
+}
+
+/* Print Styles */
+@media print {
+    .no-print, nav, .navbar, .btn, .card-footer {
+        display: none !important;
+    }
+
+    .card {
+        border: none !important;
+        box-shadow: none !important;
+    }
+}
